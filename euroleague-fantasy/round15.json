@@ -7,12 +7,53 @@
   "captain_multiplier": 2.0,
   "_note": "T1 = sreda 3.12, T2 = cetvrtak 4.12 (sa screenshota). Verovatnoce pobede su procene (kvote za 15. kolo jos nisu objavljene).",
   "fixtures": {
-    "BAS": {"opp": "vs MTA", "turn": 1, "home": true,  "win": 0.40},
-    "RMB": {"opp": "vs BAR", "turn": 1, "home": true,  "win": 0.58},
-    "MIL": {"opp": "@ HTA",  "turn": 1, "home": false, "win": 0.42},
-    "HTA": {"opp": "vs MIL", "turn": 1, "home": true,  "win": 0.58},
-    "BAY": {"opp": "vs PAR", "turn": 1, "home": true,  "win": 0.50},
-    "RED": {"opp": "@ FEN",  "turn": 1, "home": false, "win": 0.35},
-    "OLY": {"opp": "vs ASV", "turn": 2, "home": true,  "win": 0.85}
+    "BAS": {
+      "opp": "vs MTA",
+      "turn": 1,
+      "home": true,
+      "win": 0.4
+    },
+    "RMB": {
+      "opp": "vs BAR",
+      "turn": 1,
+      "home": true,
+      "win": 0.58
+    },
+    "MIL": {
+      "opp": "@ HTA",
+      "turn": 1,
+      "home": false,
+      "win": 0.42
+    },
+    "HTA": {
+      "opp": "vs MIL",
+      "turn": 1,
+      "home": true,
+      "win": 0.58
+    },
+    "BAY": {
+      "opp": "vs PAR",
+      "turn": 1,
+      "home": true,
+      "win": 0.5
+    },
+    "RED": {
+      "opp": "@ FEN",
+      "turn": 1,
+      "home": false,
+      "win": 0.35
+    },
+    "OLY": {
+      "opp": "vs ASV",
+      "turn": 2,
+      "home": true,
+      "win": 0.85
+    },
+    "BAR": {
+      "opp": "@ RMB",
+      "turn": 1,
+      "home": false,
+      "win": 0.42
+    }
   }
 }
