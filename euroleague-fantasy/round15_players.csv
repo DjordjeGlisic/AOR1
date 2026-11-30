@@ -3,18 +3,18 @@ Vezenkov,OLY,F,20.1,1,23.5,26,19,14,1.00,1,R14 21p vs HTA; R12 45.1 FP
 Fournier,OLY,G,10.4,1,12,20,12,11,0.90,1,R14 23p 11a PIR 27; cena porasla 9.6->10.4
 Maledon,RMB,G,13.9,1,21,20,15,13,1.00,1,3. u ligi po PIR-u; EL tips R15 (lista bekova)
 Washington,BAY,G,10.8,1,16,22,11,13,1.00,1,cena pala 11.1->10.8 (losiji R14)
-Carter,RED,G,8.5,1,9,13,8,14,0.90,1,cena pala 8.9->8.5
-DaSilva,BAY,F,8.2,1,10,12,9,14,0.90,1,cena pala 8.5->8.2
+Carter,RED,G,8.5,1,9,13,8,14,0.90,0,cena pala 8.9->8.5
+DaSilva,BAY,F,8.2,1,10,12,9,14,0.90,0,cena pala 8.5->8.2
 Davidovac,RED,F,5.0,1,4.5,4,4.4,14,0.80,1,klupa
-Kurucs,BAS,F,6.0,1,7,7,7,14,0.85,1,cena pala 6.2->6.0
+Kurucs,BAS,F,6.0,1,7,7,7,14,0.85,0,cena pala 6.2->6.0
 Kamenjas,BAS,C,6.2,1,18,17,8,5,0.95,1,Baskonija pobedila Efes; dabl-dablovi
 Diop,MIL,C,5.2,1,7,9,6,14,0.75,1,cena porasla 5.0->5.2
 Wright,MIL,C,15.8,0,17,33,13,14,0.95,0,MVP 13. i 14. kola (R14 29p PIR 35); cena procena
-Joseph,OLY,G,8.0,0,9,18,9,14,0.80,0,R14 27p PIR 31 vs HTA; cena procena
+Joseph,OLY,G,7.2,1,9,18,9,14,0.80,1,R14 27p PIR 31 vs HTA; cena procena
 Hall,OLY,C,9.5,0,10,11,10,12,0.80,0,cena procena
 Milutinov,OLY,C,9.5,0,9.1,9,18,10,0.75,0,cena procena
 Ward,OLY,F,8.5,0,9,9,8,14,0.85,0,
-Papanikolaou,OLY,F,4.1,1,4.5,4.5,4,14,0.75,0,jeftin T2
+Papanikolaou,OLY,F,4.0,1,4.5,4.5,4,14,0.75,1,jeftin T2
 MillerMcIntyre,OLY,G,9.8,0,8.7,9,15,14,0.85,0,cena procena
 Bryant,HTA,G,17.0,1,17,16,15,14,0.95,0,Basketballsphere R15 preporuka (17.0)
 Micic,HTA,G,11.7,0,12.3,14,13,13,0.95,0,cena procena
@@ -24,5 +24,5 @@ Koloko,RED,C,10.3,0,10.8,14,10,8,0.85,0,cena procena
 Thiemann,BAY,F,10.6,1,10,11,10,14,0.90,0,Basketballsphere cena 10.6
 Beauchamp,BAY,F,9.2,1,9,11,9,12,0.85,0,
 Tavares,RMB,C,14.5,0,13,13,15,14,0.90,0,cena procena
-Abalde,RMB,F,6.1,0,9,8,8,14,0.80,0,
+Abalde,RMB,F,6.0,1,9,8,8,14,0.80,1,
 Dobric,RED,F,4.7,0,4.5,4.5,5,14,0.80,0,
