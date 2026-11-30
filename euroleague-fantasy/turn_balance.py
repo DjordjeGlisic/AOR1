@@ -3,7 +3,7 @@ import sys, io, contextlib, itertools
 sys.argv=["x","--config","round15.json","--players","round15_players.csv"]
 with contextlib.redirect_stdout(io.StringIO()):
     exec(open("round_optimizer.py").read())
-BART=8.0  # procena cene Bartzokasa
+BART=float(__import__("os").environ.get("BART","8.0"))  # cena Bartzokasa
 inc=["Joseph","Papanikolaou","Ward","MillerMcIntyre","Hall","Milutinov","Dobric","Abalde"]
 spare0=101-6.2-cost(mine)
 res=[]
