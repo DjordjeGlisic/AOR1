@@ -1,7 +1,7 @@
 name,team,pos,credits,credits_known,season_pir,recent_pir,prior_pir,n_games,role,mine,note
 Vezenkov,OLY,F,20.1,1,23.5,26,19,14,1.00,1,R14 21p vs HTA; R12 45.1 FP
 Fournier,OLY,G,10.4,1,12,20,12,11,0.90,1,R14 23p 11a PIR 27; cena porasla 9.6->10.4
-Maledon,RMB,G,13.9,1,21,20,15,13,1.00,1,3. u ligi po PIR-u; EL tips R15 (lista bekova)
+Maledon,RMB,G,13.9,1,21,20,15,13,0.00,1,POVREDJEN; 3. u ligi po PIR-u; EL tips R15 (lista bekova)
 Washington,BAY,G,10.8,1,16,22,11,13,1.00,1,cena pala 11.1->10.8 (losiji R14)
 Carter,RED,G,8.5,1,9,13,8,14,0.90,0,cena pala 8.9->8.5
 DaSilva,BAY,F,8.2,1,10,12,9,14,0.90,0,cena pala 8.5->8.2
@@ -24,7 +24,7 @@ Koloko,RED,C,10.3,0,10.8,14,10,8,0.85,0,cena procena
 Thiemann,BAY,F,10.6,1,10,11,10,14,0.90,0,Basketballsphere cena 10.6
 Beauchamp,BAY,F,9.2,1,9,11,9,12,0.85,0,
 Tavares,RMB,C,14.5,0,13,13,15,14,0.90,0,cena procena
-Abalde,RMB,F,6.0,1,9,8,8,14,0.80,1,
+Abalde,RMB,F,6.0,1,9,8,8,14,0.00,1,POVREDJEN
 Dobric,RED,F,4.7,0,4.5,4.5,5,14,0.80,0,
 Ricci,MIL,F,4.5,0,4.5,4.5,4,14,0.75,0,jeftin
 Parra,BAR,F,7.8,1,8,8,10,14,0.80,0,Basketballsphere comeback pick; Barselona @ Real
