@@ -1,0 +1,58 @@
+{
+  "round": 16,
+  "budget": 101.0,
+  "head_coach_credits": 10.8,
+  "max_trades": 4,
+  "captain_multiplier": 2.0,
+  "_note": "T1 = cetvrtak 10.12, T2 = petak 11.12 (screenshot). Verovatnoce pobede su procene, kvote nisu nadjene.",
+  "fixtures": {
+    "BAS": {
+      "opp": "@ ZAL",
+      "turn": 1,
+      "home": false,
+      "win": 0.35
+    },
+    "RMB": {
+      "opp": "@ PAR",
+      "turn": 1,
+      "home": false,
+      "win": 0.45
+    },
+    "MIL": {
+      "opp": "vs BAY",
+      "turn": 1,
+      "home": true,
+      "win": 0.6
+    },
+    "HTA": {
+      "opp": "vs ASV",
+      "turn": 1,
+      "home": true,
+      "win": 0.68
+    },
+    "BAY": {
+      "opp": "@ MIL",
+      "turn": 1,
+      "home": false,
+      "win": 0.4
+    },
+    "RED": {
+      "opp": "@ VBC",
+      "turn": 1,
+      "home": false,
+      "win": 0.4
+    },
+    "OLY": {
+      "opp": "@ PAO",
+      "turn": 2,
+      "home": false,
+      "win": 0.48
+    },
+    "BAR": {
+      "opp": "?",
+      "turn": 1,
+      "home": true,
+      "win": 0.5
+    }
+  }
+}
