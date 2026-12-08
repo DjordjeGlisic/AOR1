@@ -26,5 +26,5 @@ for t2 in sorted(g):
     m,c=max(((mc_value(list(c[1]),600)[0],c) for c in top),key=lambda x:x[0])
     m=mc_value(list(c[1]),3000)[0]
     print(f"T2={t2}: {m:6.1f} | ostaje {budget-cost(c[1]):.1f} | "+", ".join(f"{o}->{i}" for o,i in c[2]))
-r=(set(mine)-{"Vezenkov","Diop","DaSilva"})|{"Kurucs","Wright","Clyburn"}
-show("R16 preporuka (+ trener Itoudis)", list(r), [("Vezenkov","Kurucs"),("Diop","Wright"),("DaSilva","Clyburn")], 4000)
+r=(set(mine)-{"Vezenkov","Diop","Davidovac"})|{"Colson","Wright","Kurucs"}
+show("R16 preporuka", list(r), [("Vezenkov","Colson"),("Diop","Wright"),("Davidovac","Kurucs")], 4000)
