@@ -67,10 +67,10 @@
       "win": 0.55
     },
     "DUB": {
-      "opp": "@ BES",
+      "opp": "kod kuce (po aplikaciji)",
       "turn": 2,
-      "home": false,
-      "win": 0.5
+      "home": true,
+      "win": 0.6
     },
     "FEN": {
       "opp": "vs EFE",
