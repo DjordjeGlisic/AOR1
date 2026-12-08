@@ -4,7 +4,7 @@ sys.argv=["x","--config","round16.json","--players","round16_players.csv","--sim
 with contextlib.redirect_stdout(io.StringIO()):
     exec(open("round_optimizer.py").read())
 budget=101-10.8
-cands=[n for n in P if n not in mine and P[n]["proj"]>0 and P[n]["team"]!="BAR"]
+cands=[n for n in P if n not in mine and P[n]["proj"]>0 and True]
 from collections import defaultdict
 grp=defaultdict(list)
 for k in range(0,4):

@@ -4,7 +4,7 @@
   "head_coach_credits": 10.8,
   "max_trades": 4,
   "captain_multiplier": 2.0,
-  "_note": "T1 = cetvrtak 10.12, T2 = petak 11.12 (screenshot). Verovatnoce pobede su procene, kvote nisu nadjene.",
+  "_note": "T1 = cetvrtak 10.12, T2 = petak 11.12 (screenshot). Verovatnoce pobede su procene, kvote nisu nadjene. Prosireno na sve timove osim crno-belih (PAR, VIR, BES) i ZAL, VBC. Raspored T2 (petak) po Flashscore-u: PAO-OLY, BAR-PAR, MTA-VIR, BES-DUB.",
   "fixtures": {
     "BAS": {
       "opp": "@ ZAL",
@@ -49,10 +49,52 @@
       "win": 0.48
     },
     "BAR": {
-      "opp": "?",
+      "opp": "vs PAR(tizan)",
+      "turn": 2,
+      "home": true,
+      "win": 0.62
+    },
+    "PAO": {
+      "opp": "vs OLY",
+      "turn": 2,
+      "home": true,
+      "win": 0.52
+    },
+    "MTA": {
+      "opp": "vs VIR",
+      "turn": 2,
+      "home": true,
+      "win": 0.55
+    },
+    "DUB": {
+      "opp": "@ BES",
+      "turn": 2,
+      "home": false,
+      "win": 0.5
+    },
+    "FEN": {
+      "opp": "vs EFE",
       "turn": 1,
       "home": true,
-      "win": 0.5
+      "win": 0.58
+    },
+    "EFE": {
+      "opp": "@ FEN",
+      "turn": 1,
+      "home": false,
+      "win": 0.42
+    },
+    "PRS": {
+      "opp": "vs RMB",
+      "turn": 1,
+      "home": true,
+      "win": 0.55
+    },
+    "ASV": {
+      "opp": "@ HTA",
+      "turn": 1,
+      "home": false,
+      "win": 0.32
     }
   }
 }
