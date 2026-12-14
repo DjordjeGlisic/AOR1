@@ -1,0 +1,82 @@
+{
+  "round": 17,
+  "budget": 101.9,
+  "head_coach_credits": 8.3,
+  "max_trades": 4,
+  "captain_multiplier": 2.0,
+  "_note": "T1/T2 sa screenshota za moje igrace; MTA/EFE/ASV po Flashscore-u. Verovatnoce pobede su procene. Budzet = trenutna vrednost tima (0 viska).",
+  "fixtures": {
+    "OLY": {
+      "opp": "@ PRS",
+      "turn": 1,
+      "home": false,
+      "win": 0.5
+    },
+    "BAY": {
+      "opp": "@ RMB",
+      "turn": 1,
+      "home": false,
+      "win": 0.3
+    },
+    "RMB": {
+      "opp": "vs BAY",
+      "turn": 1,
+      "home": true,
+      "win": 0.7
+    },
+    "HTA": {
+      "opp": "@ FEN",
+      "turn": 1,
+      "home": false,
+      "win": 0.4
+    },
+    "DUB": {
+      "opp": "@ VBC",
+      "turn": 1,
+      "home": false,
+      "win": 0.4
+    },
+    "MIL": {
+      "opp": "@ BES",
+      "turn": 2,
+      "home": false,
+      "win": 0.6
+    },
+    "RED": {
+      "opp": "@ PAO",
+      "turn": 2,
+      "home": false,
+      "win": 0.3
+    },
+    "BAS": {
+      "opp": "vs BAR",
+      "turn": 2,
+      "home": true,
+      "win": 0.45
+    },
+    "BAR": {
+      "opp": "@ BAS",
+      "turn": 2,
+      "home": false,
+      "win": 0.55
+    },
+    "MTA": {
+      "opp": "vs ZAL",
+      "turn": 1,
+      "home": true,
+      "win": 0.45
+    },
+    "EFE": {
+      "opp": "vs PAR",
+      "turn": 1,
+      "home": true,
+      "win": 0.55
+    },
+    "ASV": {
+      "opp": "@ VIR",
+      "turn": 2,
+      "home": false,
+      "win": 0.3
+    }
+  }
+}
