@@ -33,3 +33,12 @@ python round_optimizer.py --config round14.json --players round14_players.csv
   i ceni rezerve iz T2.
 - Na kraju se ispisuje **PROVERI PRE SAVE**: rizicni igraci, procenjene cene, nepoznat raspored
   i pravilo za kapitena posle T1.
+
+## Zvanicni EuroLeague API (el_live.py)
+Okruzenje `AOR1` dozvoljava `api-live.euroleague.net`, `live.euroleague.net`, `feeds.incrowdsports.com` (bez kljuca).
+- `python el_live.py build --round 18 --base round17_players.csv --config round17.json`
+  pravi `round18.json` + `round18_players.csv`: raspored, T1/T2 po danu, verovatnoce pobede iz gol-razlike,
+  PIR sezona / poslednjih 5, kolona `play` za igrace koji su propustili poslednje utakmice.
+- `python el_live.py live --round 17 --players round17_players.csv` – uzivo PIR mojih igraca, ko nije igrao, zamene posle T1.
+- `python el_live.py coaches --round 18` – ocekivani poeni trenera za sve timove.
+Cene i fantasy pozicije API ne daje: uzimaju se iz `--base` CSV-a; novi igraci dobijaju procenu (`credits_known=0`).
