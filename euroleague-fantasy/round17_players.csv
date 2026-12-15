@@ -2,7 +2,7 @@ name,team,pos,credits,credits_known,season_pir,recent_pir,prior_pir,n_games,role
 Vezenkov,OLY,F,19.9,1,23.5,26,19,14,1.00,0,
 Fournier,OLY,G,11.4,1,13,22,12,11,0.90,1,@Paris
 Maledon,RMB,G,13.9,1,21,20,15,13,0.00,0,POVREDJEN
-Washington,BAY,G,10.2,1,16,18,11,13,1.00,0,cena pala 10.8->10.2
+Washington,BAY,G,10.2,1,16,10,11,13,1.00,0,hronicno slab (korisnik)
 Carter,RED,G,8.5,1,9,13,8,14,0.90,0,cena pala 8.9->8.5
 DaSilva,BAY,F,7.9,1,10.6,9.7,9,14,0.90,1,"poslednjih 5: 9.68, R16 = 1"
 Davidovac,RED,F,4.7,1,4.5,4,4.4,14,0.80,1,@VBC
