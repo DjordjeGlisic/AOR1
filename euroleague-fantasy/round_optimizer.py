@@ -21,7 +21,7 @@ T1/T2: Monte Carlo - posle T1 vidis rezultate i ponovo slazes postavu: igraci iz
 
 Pokretanje:  python round_optimizer.py --config round14.json --players round14_players.csv
 """
-import argparse, csv, json, os, random
+import argparse, csv, json, os, random, re
 from math import erf, sqrt
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -40,6 +40,29 @@ FORMATIONS = [(2, 2, 1), (1, 2, 2), (2, 1, 2), (1, 3, 1), (3, 1, 1)]
 K_SHRINK = 6
 
 # ------------------------------------------------------------------ podaci + projekcija
+# Kolona "play" u CSV-u (nije obavezna): verovatnoca da igrac igra.
+#   broj 0-1, ili status: OUT=0, DOUBT/Q=0.5, GTD/PROBABLE=0.8, OK/prazno=1.
+#   Ako u napomeni pise POVREDJEN/OUT/DNP a "play" je prazno -> 0.
+STATUS = {"out": 0.0, "dnp": 0.0, "doubt": 0.5, "q": 0.5, "questionable": 0.5,
+          "gtd": 0.8, "probable": 0.8, "ok": 1.0, "": 1.0}
+
+
+BASE_PLAY = cfg.get("base_play", 0.95)  # i "zdrav" igrac nekad ne igra (odmor, iznenadna povreda)
+
+
+def parse_play(v, note=""):
+    v = (v or "").strip().lower()
+    words = set(re.findall(r"[A-Z]+", (note or "").upper()))
+    if v == "" and (words & {"POVREDJEN", "OUT", "DNP"} or "NE IGRA" in (note or "").upper()):
+        return 0.0
+    if v == "":
+        return BASE_PLAY
+    try:
+        return max(0.0, min(1.0, float(v)))
+    except ValueError:
+        return STATUS.get(v, 1.0)
+
+
 P = {}
 for r in csv.DictReader(open(args.players)):
     for k in ("credits", "season_pir", "recent_pir", "prior_pir", "role"):
@@ -55,8 +78,10 @@ for r in csv.DictReader(open(args.players)):
     C = r["credits"] * 1.05
     match = (1.03 if fx["home"] else 0.97) * (0.94 + 0.12 * fx["win"])
     r["A"], r["B"], r["C"] = A, B, C
-    r["proj"] = (0.45 * A + 0.35 * B + 0.20 * C) * r["role"] * match
-    r["sd"] = 0.40 * r["proj"] + 3
+    r["proj_if"] = (0.45 * A + 0.35 * B + 0.20 * C) * r["role"] * match   # ako igra
+    r["play"] = parse_play(r.get("play", ""), r.get("note", ""))          # verovatnoca da igra
+    r["proj"] = r["proj_if"] * r["play"]                                  # ocekivano (sa rizikom DNP)
+    r["sd"] = 0.40 * r["proj_if"] + 3
     P[r["name"]] = r
 
 
@@ -121,7 +146,8 @@ def mc_value(names, sims, seed=11, strategy=None):
     tot, vals = 0.0, []
     for _ in range(sims):
         shock = {t: rnd.gauss(0, 1) for t in teams}
-        sc = {n: P[n]["proj"] + P[n]["sd"] * (0.8 * rnd.gauss(0, 1) + 0.6 * shock[P[n]["team"]]) for n in names}
+        sc = {n: (P[n]["proj_if"] + P[n]["sd"] * (0.8 * rnd.gauss(0, 1) + 0.6 * shock[P[n]["team"]]))
+              if rnd.random() < P[n]["play"] else 0.0 for n in names}   # DNP -> 0 poena
         if has_t2:
             known = {n: (sc[n] if P[n]["turn"] == 1 else P[n]["proj"]) for n in names}
             _, f5, s6, c, _ = best_lineup(names, known, fixed, cap_pool)
@@ -212,7 +238,7 @@ def show(title, roster, moves, sims):
         for o, i in nm:
             print(f"   OUT {P[o]['pos']} {o:<14}{P[o]['credits']:>5} ({P[o]['proj']:.1f}, T{P[o]['turn']})  ->  "
                   f"IN {i:<14}{P[i]['credits']:>5} ({P[i]['proj']:.1f}, T{P[i]['turn']})")
-    fmt = lambda n: f"{P[n]['pos']} {n} (T{P[n]['turn']}, {P[n]['proj']:.1f})"
+    fmt = lambda n: f"{P[n]['pos']} {n} (T{P[n]['turn']}, {P[n]['proj']:.1f}" + (f", igra {P[n]['play']:.0%}" if P[n]["play"] < BASE_PLAY else "") + ")"
     print(f"formacija {form[0]}-{form[1]}-{form[2]} | strategija: " + ("T1 u start, T2 na klupu (zamene u pauzi)" if strat == "t1first" else "najjaca postava po projekciji"))
     print("   petorka: " + ", ".join(fmt(n) + (" [KAPITEN]" if n == cap else "") for n in sorted(five, key=lambda n: "GFC".index(P[n]["pos"]))))
     print("   6.:      " + fmt(sixth))
@@ -223,9 +249,30 @@ def show(title, roster, moves, sims):
     return m
 
 
+def preflight(roster, cap):
+    """Spisak stvari koje MORAJU da se provere pre Save (da ne ponovimo gresku sa Vezenkovim)."""
+    print("\n=== PROVERI PRE SAVE ===")
+    risk = [n for n in roster if P[n]["play"] < BASE_PLAY]
+    for n in risk:
+        print(f"   ! {n}: verovatnoca da igra {P[n]['play']:.0%} ({P[n]['note']})")
+    est = [n for n in roster if not P[n]["known"]]
+    if est:
+        print("   ! cena je procena, proveri u aplikaciji: " + ", ".join(est))
+    unk = sorted({P[n]["team"] for n in roster if "?" in P[n]["opp"]})
+    if unk:
+        print("   ! raspored nepoznat za: " + ", ".join(unk))
+    if P[cap]["turn"] == 1:
+        t2 = sorted([n for n in roster if P[n]["turn"] == 2], key=lambda n: -P[n]["proj"])
+        print(f"   * kapiten {cap} igra u T1 -> posle T1, ako ima < {P[cap]['proj_if']:.0f} FP ili NIJE IGRAO, "
+              f"prebaci kapitena na {t2[0] if t2 else 'najboljeg iz T2'}")
+    print("   * proveri injury report (BasketNews/EuroLeague) i najavljene sastave NA DAN utakmice;")
+    print("     ako je neko upitan, upisi u CSV kolonu play (npr. 0.5) i pusti skriptu ponovo")
+
+
 base = show("TRENUTNI TIM", tuple(sorted(mine)), (), args.sims)
 _, m_best, _, r_best, mv_best = scored[0]
 best = show("NAJBOLJI TIM (preporuka)", r_best, mv_best, args.sims)
+preflight(r_best, initial_lineup(list(r_best), mc_value(list(r_best), 300)[2])[3])
 print(f"\nDobit: +{best - base:.1f} FP")
 # alternativa sa manje trejdova
 few = [s for s in scored if 0 < len(net_moves(s[4])) <= 4]

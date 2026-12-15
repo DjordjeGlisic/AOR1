@@ -24,3 +24,12 @@ python round_optimizer.py --config round14.json --players round14_players.csv
 - Kvote: P(>=20), P(>=30) i fer kvota po igracu.
 - Monte Carlo sa korelacijom saigraca i re-optimizacijom postave izmedju T1 i T2.
 - Za novo kolo: kopiraj `round14.json` / `round14_players.csv`, azuriraj termine, kvote, cene i PIR.
+
+## Rizik da igrac ne igra (dodato posle 17. kola – Vezenkov DNP)
+- Kolona `play` u `roundXX_players.csv` (nije obavezna): verovatnoca da igrac igra.
+  Broj 0–1 ili status: `OUT`=0, `DOUBT`/`Q`=0.5, `GTD`/`PROBABLE`=0.8. Prazno = `base_play` (podrazumevano 0.95).
+- Ako u napomeni pise `POVREDJEN`, `OUT`, `DNP` ili `NE IGRA`, a `play` je prazno, igrac se racuna kao 0.
+- Monte Karlo simulira i "nije igrao" (0 poena), pa skripta sama izbegava rizicne kapitene
+  i ceni rezerve iz T2.
+- Na kraju se ispisuje **PROVERI PRE SAVE**: rizicni igraci, procenjene cene, nepoznat raspored
+  i pravilo za kapitena posle T1.
