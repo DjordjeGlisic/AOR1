@@ -1,0 +1,131 @@
+{
+  "round": 18,
+  "budget": 101.9,
+  "head_coach_credits": 9.0,
+  "max_trades": 4,
+  "captain_multiplier": 2.0,
+  "base_play": 0.95,
+  "_note": "Generisano iz EuroLeague API-ja (el_live.py). T1 = prvi dan kola. Verovatnoce iz gol-razlike. Budzet/trener/trejdove proveri u aplikaciji. Trener ~9.0 (procena), budzet 101.9 iz 17. kola.",
+  "fixtures": {
+    "HTA": {
+      "opp": "vs ZAL",
+      "turn": 1,
+      "home": true,
+      "win": 0.64
+    },
+    "ZAL": {
+      "opp": "@ HTA",
+      "turn": 1,
+      "home": false,
+      "win": 0.36
+    },
+    "FBT": {
+      "opp": "vs MTA",
+      "turn": 1,
+      "home": true,
+      "win": 0.82
+    },
+    "MTA": {
+      "opp": "@ FBT",
+      "turn": 1,
+      "home": false,
+      "win": 0.18
+    },
+    "ASV": {
+      "opp": "vs DUB",
+      "turn": 1,
+      "home": true,
+      "win": 0.39
+    },
+    "DUB": {
+      "opp": "@ ASV",
+      "turn": 1,
+      "home": false,
+      "win": 0.61
+    },
+    "RMB": {
+      "opp": "vs VBC",
+      "turn": 1,
+      "home": true,
+      "win": 0.6
+    },
+    "VBC": {
+      "opp": "@ RMB",
+      "turn": 1,
+      "home": false,
+      "win": 0.4
+    },
+    "EFS": {
+      "opp": "vs MIL",
+      "turn": 2,
+      "home": true,
+      "win": 0.64
+    },
+    "MIL": {
+      "opp": "@ EFS",
+      "turn": 2,
+      "home": false,
+      "win": 0.36
+    },
+    "OLY": {
+      "opp": "vs PAR",
+      "turn": 2,
+      "home": true,
+      "win": 0.72
+    },
+    "PAR": {
+      "opp": "@ OLY",
+      "turn": 2,
+      "home": false,
+      "win": 0.28
+    },
+    "BAY": {
+      "opp": "vs PAO",
+      "turn": 2,
+      "home": true,
+      "win": 0.38
+    },
+    "PAO": {
+      "opp": "@ BAY",
+      "turn": 2,
+      "home": false,
+      "win": 0.62
+    },
+    "KBA": {
+      "opp": "vs PBB",
+      "turn": 2,
+      "home": true,
+      "win": 0.51
+    },
+    "PBB": {
+      "opp": "@ KBA",
+      "turn": 2,
+      "home": false,
+      "win": 0.49
+    },
+    "CZV": {
+      "opp": "vs BJK",
+      "turn": 2,
+      "home": true,
+      "win": 0.72
+    },
+    "BJK": {
+      "opp": "@ CZV",
+      "turn": 2,
+      "home": false,
+      "win": 0.28
+    },
+    "BAR": {
+      "opp": "vs VIR",
+      "turn": 2,
+      "home": true,
+      "win": 0.6
+    },
+    "VIR": {
+      "opp": "@ BAR",
+      "turn": 2,
+      "home": false,
+      "win": 0.4
+    }
+  }
+}
