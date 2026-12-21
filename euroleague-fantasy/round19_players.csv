@@ -1,0 +1,298 @@
+name,team,pos,credits,credits_known,season_pir,recent_pir,prior_pir,n_games,role,mine,note,play
+MillerMcIntyre,OLY,G,9.8,0,7.4,3.2,15,17,1.0,0,prosla ut. PIR -1,
+Ward,OLY,F,8.5,0,9.4,9.6,8,18,1.0,0,prosla ut. PIR 4,
+Montero,OLY,G,17.3,0,20.3,20.3,20.3,6,1.0,0,propustio poslednje 12 ut.,0
+Vezenkov,OLY,F,19.9,1,23.0,19.0,19,16,1.0,0,prosla ut. PIR 19,
+Papanikolaou,OLY,F,4.0,1,2.5,-0.5,4,16,1.0,1,propustio poslednje 1 ut.; POVREDJEN (crveni krst u app),0
+Dorsey,OLY,G,10.6,0,12.0,12.0,12.0,5,1.0,0,propustio poslednje 13 ut.,0
+Ndiaye,OLY,F,8.9,0,9.8,9.6,9.8,18,1.0,0,prosla ut. PIR 10,
+Milutinov,OLY,C,9.5,0,9.6,10.2,18,12,1.0,0,prosla ut. PIR 16,
+Joseph,OLY,G,6.8,1,6.4,10.6,9,17,1.0,0,prosla ut. PIR 9,
+Hall,OLY,C,9.5,0,8.8,11.8,10,17,1.0,0,prosla ut. PIR 5,
+Jones,OLY,C,8.4,0,9.6,12.4,9.2,18,1.0,0,prosla ut. PIR 15,
+Fournier,OLY,G,11.8,1,13.3,20.2,12,15,1.0,1,prosla ut. PIR 13,
+Plotas,OLY,G,4.0,0,0.3,0.3,0.3,3,1.0,0,propustio poslednje 5 ut. [API],0
+Dunston,OLY,C,4.0,0,3.8,6.0,3.8,4,1.0,0,propustio poslednje 2 ut. [API],0.25
+Netzipoglou,OLY,G,4.0,0,1.6,1.0,1.6,9,1.0,0,propustio poslednje 1 ut. [API],0.5
+Motley,CZV,C,4.0,0,1.4,6.0,1.4,8,1.0,0,prosla ut. PIR 10 [API],
+JonesCZV,CZV,G,12.0,0,14.9,23.8,13.8,17,1.0,0,prosla ut. PIR 34,
+Miljenovic,CZV,G,4.0,0,0.0,0.0,0.0,3,1.0,0,propustio poslednje 15 ut. [API],0
+Weiler-Babb,CZV,G,5.3,0,5.4,8.6,5.4,18,1.0,0,prosla ut. PIR 15 [API],
+Butler,CZV,G,7.1,0,7.6,13.0,7.6,14,1.0,0,propustio poslednje 3 ut.,0
+Carter,CZV,G,8.5,1,11.3,12.0,8,18,1.0,0,prosla ut. PIR 19,
+Dobric,CZV,F,4.7,0,4.1,3.4,5,17,1.0,0,prosla ut. PIR 10,
+Izundu,CZV,C,4.6,0,4.5,6.2,4.5,13,1.0,0,prosla ut. PIR 8 [API],
+Nwora,CZV,F,13.9,1,14.9,14.8,15,17,1.0,0,propustio poslednje 1 ut.,0.5
+Ojeleye,CZV,F,7.5,0,8.1,5.7,8.1,16,1.0,0,propustio poslednje 2 ut.,0.25
+Kramer,CZV,G,4.1,0,3.8,7.2,3.8,16,1.0,0,prosla ut. PIR 18 [API],
+Moneke,CZV,F,12.0,0,13.9,17.0,13.7,16,1.0,0,prosla ut. PIR 17,
+Davidovac,CZV,F,5.2,1,6.3,5.4,4.4,15,1.0,1,prosla ut. PIR 12,
+Baldwin,CZV,F,4.6,0,4.5,4.0,4.5,8,1.0,0,propustio poslednje 3 ut. [API],0
+Djurisic,CZV,G,4.0,0,2.8,2.8,2.8,5,1.0,0,propustio poslednje 6 ut. [API],0
+Koloko,CZV,C,10.3,0,9.8,6.2,10,11,1.0,0,prosla ut. PIR 4,
+Toppin,HTA,F,4.9,0,4.8,4.6,4.8,11,1.0,0,prosla ut. PIR 7 [API],
+German,HTA,G,4.0,0,2.1,1.0,2.1,14,1.0,0,prosla ut. PIR 9 [API],
+Blakeney,HTA,G,8.8,0,10.3,11.0,9.8,18,1.0,0,prosla ut. PIR 20,
+Bryant,HTA,G,17.0,0,19.9,18.2,15,18,1.0,0,prosla ut. PIR 29,
+Wainright,HTA,F,6.1,0,6.3,9.8,6.3,18,1.0,0,prosla ut. PIR 14 [API],
+Satoransky,HTA,G,9.1,0,9.2,10.6,8.8,17,1.0,0,prosla ut. PIR 17,
+Leday,HTA,F,11.4,0,12.4,11.2,13.0,18,1.0,0,prosla ut. PIR 3,
+Odiase,HTA,C,6.6,0,7.0,5.2,6.9,17,1.0,0,prosla ut. PIR 8,
+Micic,HTA,G,12.0,1,12.6,18.5,13,14,1.0,0,propustio poslednje 3 ut.,0
+Oturu,HTA,C,14.0,1,14.3,14.8,14,18,1.0,0,prosla ut. PIR 8,
+Caboclo,HTA,C,4.2,0,4.0,4.0,4.0,8,1.0,0,propustio poslednje 8 ut. [API],0
+Carrington,HTA,G,4.0,0,1.4,1.5,1.4,5,1.0,0,propustio poslednje 1 ut. [API],0.5
+Coffey,HTA,G,4.9,0,4.9,2.4,4.9,14,1.0,0,prosla ut. PIR 1 [API],
+Ginat,HTA,F,4.0,0,1.0,0.5,1.0,4,1.0,0,prosla ut. PIR 1 [API],
+Norris,BAY,F,6.0,0,5.8,5.8,6.2,14,1.0,0,prosla ut. PIR 0,
+DaSilva,BAY,F,7.9,1,8.4,2.6,9,16,1.0,0,prosla ut. PIR 3,
+Beauchamp,BAY,F,9.2,1,6.4,8.0,9,12,1.0,0,propustio poslednje 4 ut.,0
+Voigtmann,BAY,C,5.9,0,6.4,8.8,6.1,16,1.0,0,prosla ut. PIR 11,
+Jensen,BAY,G,4.0,0,1.8,1.0,1.8,8,1.0,0,propustio poslednje 1 ut. [API],0.5
+Jessup,BAY,G,6.4,0,6.7,5.4,6.7,17,1.0,0,prosla ut. PIR 7,
+Lucic,BAY,F,8.7,0,9.4,10.3,9.6,15,1.0,0,prosla ut. PIR 7,
+Obst,BAY,G,7.8,0,8.5,9.2,8.5,18,1.0,0,prosla ut. PIR 9,
+Hollatz,BAY,G,4.0,0,1.0,2.0,1.0,9,1.0,0,prosla ut. PIR 6 [API],
+Jokubaitis,BAY,G,7.5,0,7.6,5.6,8.1,17,1.0,0,prosla ut. PIR 0,
+Thiemann,BAY,F,10.6,1,12.3,9.0,10,18,1.0,0,prosla ut. PIR 11,
+Wiley,BAY,C,9.3,0,10.1,9.2,10.3,16,1.0,0,prosla ut. PIR 7,
+Washington,BAY,G,10.2,1,12.4,10.4,11,16,1.0,0,prosla ut. PIR 16,
+Giffey,BAY,F,4.0,0,2.7,11.0,2.7,6,1.0,0,propustio poslednje 2 ut. [API],0.25
+BaldwinBAY,BAY,G,5.6,0,5.8,5.8,5.8,5,1.0,0,propustio poslednje 8 ut. [API],0
+Burnell,MIL,F,5.8,0,6.2,5.0,6.0,18,1.0,0,prosla ut. PIR 9,
+Cole,MIL,G,7.8,0,8.8,9.8,8.5,18,1.0,0,prosla ut. PIR 13,
+Wright,MIL,C,17.3,1,19.2,29.8,13,18,1.0,1,prosla ut. PIR 21,
+Tonut,MIL,G,4.0,0,0.5,0.5,0.5,4,1.0,0,propustio poslednje 1 ut. [API],0.5
+Bolmaro,MIL,G,9.0,0,10.0,13.5,10.0,17,1.0,0,prosla ut. PIR 10,
+Thompson,MIL,G,6.6,0,6.9,9.4,7.0,18,1.0,0,prosla ut. PIR 6,
+Ricci,MIL,F,4.5,0,2.9,5.2,4,14,1.0,0,prosla ut. PIR 6,
+HallMIL,MIL,G,9.8,0,10.7,11.8,11.1,18,1.0,0,prosla ut. PIR 4,
+Guduric,MIL,G,6.8,0,7.2,8.3,7.2,15,1.0,0,propustio poslednje 2 ut.,0.25
+Peters,MIL,F,7.7,0,7.9,2.0,8.4,14,1.0,0,prosla ut. PIR 2,
+Booker,MIL,C,6.2,0,6.4,6.4,6.4,9,1.0,0,propustio poslednje 9 ut.,0
+Mathews,MIL,G,4.0,0,3.4,-0.2,3.4,17,1.0,0,prosla ut. PIR 0 [API],
+Diop,MIL,C,6.0,1,7.8,8.0,6,12,1.0,0,prosla ut. PIR 1,
+Luwawu-Cabarrot,RMB,F,5.7,0,5.8,12.7,5.8,16,1.0,0,propustio poslednje 1 ut. [API],0.5
+Pradilla,RMB,F,6.9,0,7.2,9.0,7.4,18,1.0,0,prosla ut. PIR 4,
+Abalde,RMB,F,6.0,1,7.1,5.3,8,16,1.0,0,prosla ut. PIR 6,
+Campazzo,RMB,G,11.5,0,12.6,11.0,13.2,13,1.0,0,prosla ut. PIR 6,
+Procida,RMB,F,7.2,0,7.5,11.5,7.8,13,1.0,0,prosla ut. PIR 5,
+Maledon,RMB,G,15.3,1,22.2,24.8,15,15,1.0,1,prosla ut. PIR 23,
+Jantunen,RMB,F,6.8,0,8.2,11.5,7.2,11,1.0,0,prosla ut. PIR 18,
+Tavares,RMB,C,14.6,1,14.4,16.4,15,18,1.0,0,prosla ut. PIR 9,
+Feliz,RMB,G,9.5,1,13.4,12.2,13,18,1.0,0,prosla ut. PIR 25,
+JonesRMB,RMB,C,6.2,0,6.3,3.8,6.5,18,1.0,0,prosla ut. PIR 2,
+Sarr,RMB,C,4.8,0,4.8,6.0,4.8,5,1.0,0,propustio poslednje 2 ut. [API],0.25
+SmithJr,RMB,F,4.0,0,3.5,0.2,3.5,14,1.0,0,propustio poslednje 1 ut. [API],0.5
+Okeke,RMB,C,7.8,0,8.6,7.8,8.5,16,1.0,0,prosla ut. PIR 11,
+Shulga,RMB,F,4.0,0,0.2,-2.0,0.2,4,1.0,0,propustio poslednje 3 ut. [API],0
+Llull,RMB,G,4.4,0,4.2,3.6,4.2,8,1.0,0,prosla ut. PIR 1 [API],
+NdiayeRMB,RMB,F,4.0,0,0.7,0.5,0.7,3,1.0,0,prosla ut. PIR 2 [API],
+Howard,KBA,G,4.0,0,0.3,0.3,0.3,3,1.0,0,propustio poslednje 15 ut. [API],0
+Lawson,KBA,F,7.3,0,8.4,8.4,7.9,18,1.0,0,prosla ut. PIR 18,
+Simmons,KBA,G,8.0,0,8.7,15.0,8.8,17,1.0,0,prosla ut. PIR 8,
+Stewart,KBA,F,8.4,0,9.0,7.4,9.2,18,1.0,0,prosla ut. PIR 5,
+Duarte,KBA,F,10.2,0,11.7,13.4,11.5,15,1.0,0,prosla ut. PIR 14,
+Joksimovic,KBA,F,5.2,0,5.2,10.4,5.2,16,1.0,0,prosla ut. PIR 6 [API],
+Kurucs,KBA,F,6.0,1,6.0,3.0,7,13,1.0,0,prosla ut. PIR 8,
+Sedekerskis,KBA,F,10.1,0,12.9,12.7,11.3,10,1.0,0,prosla ut. PIR 27,
+Spagnolo,KBA,G,5.5,1,4.5,8.4,5,17,1.0,1,prosla ut. PIR 11,
+Baugh,KBA,G,6.0,0,6.2,-1.0,6.2,13,1.0,0,propustio poslednje 4 ut.,0
+Frisch,KBA,F,5.9,0,6.1,0.0,6.1,11,1.0,0,propustio poslednje 4 ut.,0
+Faried,KBA,C,12.1,0,13.9,15.0,13.8,12,1.0,0,prosla ut. PIR 15,
+Santos,KBA,C,8.1,0,8.2,5.0,8.9,10,1.0,0,prosla ut. PIR 2,
+Smits,KBA,C,4.6,0,4.5,2.6,4.5,6,1.0,0,prosla ut. PIR 10 [API],
+Kamenjas,KBA,C,7.0,1,13.0,9.4,8,7,1.0,1,prosla ut. PIR 2,
+Perrin,KBA,C,9.9,1,20.5,20.5,10,4,1.0,0,propustio poslednje 1 ut.,0.5
+Punter,BAR,G,12.8,0,13.7,3.0,14.8,11,1.0,0,prosla ut. PIR 3,
+Gibson,BAR,G,8.8,0,10.7,9.3,9.7,12,1.0,0,prosla ut. PIR 21,
+Martin,BAR,F,7.2,0,7.8,9.2,7.8,18,1.0,0,prosla ut. PIR 9,
+Umude,BAR,F,4.0,0,3.5,0.8,3.5,18,1.0,0,prosla ut. PIR -3 [API],
+Robinson,BAR,G,12.8,0,12.4,8.0,9,18,1.0,0,prosla ut. PIR -1,
+Brizuela,BAR,G,6.3,0,6.0,0.5,8,16,1.0,0,prosla ut. PIR -5,
+Ubal,BAR,G,4.6,0,4.6,7.0,4.6,9,1.0,0,propustio poslednje 1 ut. [API],0.5
+Nkamhoua,BAR,F,6.4,0,7.0,10.4,6.7,18,1.0,0,prosla ut. PIR 12,
+Nunez,BAR,G,4.9,0,4.8,9.0,4.8,6,1.0,0,propustio poslednje 3 ut. [API],0
+Balcerowski,BAR,C,7.7,0,9.2,9.2,8.4,18,1.0,0,prosla ut. PIR 22,
+Minaya,BAR,G,5.1,0,5.2,11.0,5.2,13,1.0,0,propustio poslednje 2 ut. [API],0.25
+Parra,BAR,F,8.2,1,9.2,10.4,10,17,1.0,1,prosla ut. PIR 4,
+Evbuomwan,BAR,F,6.2,0,6.1,6.0,6.4,10,1.0,0,prosla ut. PIR 3,
+Nebo,BAR,C,10.7,0,12.1,12.1,12.1,10,1.0,0,propustio poslednje 5 ut.,0
+Hayes,BAR,G,4.8,0,4.8,4.8,4.8,4,1.0,0,prosla ut. PIR 17 [API],
+Lundberg,MTA,G,6.9,0,7.3,7.3,7.3,6,1.0,0,propustio poslednje 12 ut.,0
+Hoard,MTA,F,9.2,0,10.5,12.4,10.2,18,1.0,0,prosla ut. PIR 15,
+ClarkIii,MTA,G,8.7,0,9.5,9.8,9.6,18,1.0,0,prosla ut. PIR 7,
+BacotJr.,MTA,C,4.1,0,3.9,0.6,3.9,15,1.0,0,prosla ut. PIR -3 [API],
+Sorkin,MTA,F,8.4,0,9.6,11.2,9.2,18,1.0,0,prosla ut. PIR 15,
+Brissett,MTA,F,9.1,0,10.8,10.2,10.1,18,1.0,0,prosla ut. PIR 22,
+Rayman,MTA,F,4.0,0,0.4,-2.0,0.4,12,1.0,0,prosla ut. PIR -3 [API],
+Dibartolomeo,MTA,G,4.0,0,1.4,1.5,1.4,8,1.0,0,prosla ut. PIR 2 [API],
+Wallace,MTA,G,4.0,0,3.2,2.8,3.2,18,1.0,0,prosla ut. PIR 3 [API],
+Theis,MTA,C,8.1,0,8.9,0.5,8.9,13,1.0,0,propustio poslednje 2 ut.,0.25
+Madar,MTA,G,10.5,0,13.9,11.6,10,18,1.0,0,prosla ut. PIR 21,
+Colson,MTA,F,9.0,0,10.4,9.6,10,18,1.0,0,prosla ut. PIR 1,
+Leaf,MTA,F,4.0,0,3.5,5.3,3.5,13,1.0,0,prosla ut. PIR 1 [API],
+BaldwinMTA,MTA,G,6.2,1,8.5,8.8,7,6,1.0,0,propustio poslednje 1 ut.,0.5
+Okobo,DUB,G,10.4,0,11.9,12.4,11.7,18,1.0,0,prosla ut. PIR 16,
+Bacon,DUB,F,11.0,0,15.6,9.8,12,18,1.0,0,prosla ut. PIR 2,
+Blossomgame,DUB,F,7.1,0,8.1,11.6,7.6,18,1.0,0,prosla ut. PIR 16,
+Mintz,DUB,G,4.0,0,1.7,-2.0,1.7,10,1.0,0,propustio poslednje 3 ut. [API],0
+Bertans,DUB,F,4.0,0,2.5,4.0,2.5,10,1.0,0,prosla ut. PIR 3 [API],
+Kondic,DUB,G,4.0,0,1.7,1.0,1.7,10,1.0,0,prosla ut. PIR -6 [API],
+Kabengele,DUB,C,15.0,0,17.2,14.4,15,18,1.0,0,prosla ut. PIR 10,
+Diakite,DUB,C,4.0,0,3.6,-0.7,3.6,16,1.0,0,propustio poslednje 1 ut. [API],0.5
+Shengelia,DUB,F,7.0,0,7.9,14.0,7.4,17,1.0,0,prosla ut. PIR 15,
+McKWright,DUB,G,15.1,0,8.5,6.0,17,16,1.0,0,propustio poslednje 2 ut.,0.25
+Petrusev,DUB,C,9.8,0,12.2,17.4,10.9,17,1.0,0,prosla ut. PIR 33,
+Walkup,DUB,G,4.0,0,3.5,4.0,3.5,11,1.0,0,prosla ut. PIR 13 [API],
+Dangubic,DUB,F,4.0,0,2.3,1.0,2.3,6,1.0,0,propustio poslednje 4 ut. [API],0
+Musa,DUB,G,9.5,0,11.0,12.4,10.6,11,1.0,0,prosla ut. PIR 15,
+Huertas,DUB,G,6.3,0,7.7,9.6,6.7,7,1.0,0,prosla ut. PIR 14,
+Loyd,EFS,G,10.2,0,11.3,12.6,11.5,18,1.0,0,prosla ut. PIR 8,
+Yusta,EFS,F,5.3,0,5.4,5.4,5.4,17,1.0,0,prosla ut. PIR 4 [API],
+Saric,EFS,F,14.8,1,15.4,16.0,12,18,1.0,1,prosla ut. PIR 19,
+Russell,EFS,G,4.0,0,2.3,2.3,2.3,7,1.0,0,propustio poslednje 6 ut. [API],0
+Dozier,EFS,G,4.0,0,3.6,2.6,3.6,14,1.0,0,prosla ut. PIR 9 [API],
+Malcolm,EFS,F,12.1,0,13.8,17.0,13.8,16,1.0,0,propustio poslednje 2 ut.,0.25
+Fernando,EFS,C,10.4,0,12.0,13.5,11.8,15,1.0,0,prosla ut. PIR 15,
+Osmani,EFS,F,4.0,0,2.9,4.0,2.9,14,1.0,0,propustio poslednje 4 ut. [API],0
+Strazel,EFS,G,11.6,0,13.6,13.6,13.2,18,1.0,0,prosla ut. PIR 20,
+Yilmaz,EFS,F,4.0,0,1.2,0.2,1.2,8,1.0,0,prosla ut. PIR 1 [API],
+James,EFS,G,14.0,0,13.7,13.7,15,3,1.0,0,propustio poslednje 15 ut.,0
+JonesEFS,EFS,C,6.7,0,7.3,6.8,7.1,18,1.0,0,prosla ut. PIR 11,
+Payne,EFS,G,10.0,0,10.6,7.0,10,15,1.0,0,prosla ut. PIR -2,
+Papagiannis,EFS,C,4.0,0,3.5,5.0,3.5,10,1.0,0,prosla ut. PIR 0 [API],
+Cale,ASV,F,4.7,0,4.6,4.6,4.6,5,1.0,0,propustio poslednje 11 ut. [API],0
+FodzoDada,ASV,G,5.1,1,5.4,4.8,5,17,1.0,0,prosla ut. PIR -3,
+Mills,ASV,G,11.5,0,13.1,7.0,13.1,12,1.0,0,propustio poslednje 4 ut.,0
+Massa,ASV,F,4.3,0,4.1,3.4,4.1,18,1.0,0,prosla ut. PIR -6 [API],
+Gach,ASV,F,9.1,0,10.4,12.6,10.1,18,1.0,0,prosla ut. PIR 15,
+Bolomboy,ASV,C,7.5,0,8.5,7.8,8.1,16,1.0,0,prosla ut. PIR 14,
+Lighty,ASV,F,4.0,0,3.3,1.0,3.3,16,1.0,0,prosla ut. PIR -1 [API],
+Besson,ASV,G,9.0,0,10.9,11.6,9,17,1.0,0,prosla ut. PIR 10,
+Pons,ASV,F,4.3,0,4.1,8.0,4.1,10,1.0,0,propustio poslednje 3 ut. [API],0
+Waters,ASV,G,7.6,0,8.5,6.0,8.2,17,1.0,0,prosla ut. PIR 13,
+Sestina,ASV,F,5.3,0,5.4,7.0,5.4,18,1.0,0,prosla ut. PIR 15 [API],
+Crowder,ASV,F,8.7,0,9.7,7.0,9.7,12,1.0,0,propustio poslednje 4 ut.,0
+WashingtonJr,ASV,G,10.0,0,11.9,15.4,11.3,14,1.0,0,prosla ut. PIR 19,
+Jackson,ASV,F,5.3,0,5.3,-0.5,5.3,6,1.0,0,propustio poslednje 2 ut. [API],0.25
+Dossou-Yovo,ASV,C,6.6,0,7.0,3.0,7.0,6,1.0,0,propustio poslednje 1 ut.,0.5
+Brown,ZAL,G,8.2,0,9.0,6.2,9.0,18,1.0,0,prosla ut. PIR 7 [API],
+Williams-Goss,ZAL,G,5.3,0,5.4,5.3,5.4,5,1.0,0,prosla ut. PIR 14 [API],
+Edwards,ZAL,G,10.2,0,11.6,9.6,11.6,18,1.0,0,prosla ut. PIR 22 [API],
+Tubelis,ZAL,F,14.2,0,16.5,16.0,16.5,18,1.0,0,prosla ut. PIR 19 [API],
+Lo,ZAL,G,4.0,0,2.2,3.0,2.2,10,1.0,0,propustio poslednje 1 ut. [API],0.5
+Sleva,ZAL,F,6.5,0,6.9,9.6,6.9,18,1.0,0,prosla ut. PIR 4 [API],
+Valanciunas,ZAL,C,16.0,0,18.7,15.6,18.7,18,1.0,0,prosla ut. PIR 20 [API],
+Blazevic,ZAL,C,4.0,0,1.9,2.5,1.9,10,1.0,0,prosla ut. PIR 6 [API],
+Grigonis,ZAL,G,9.0,0,10.1,13.0,10.1,18,1.0,0,prosla ut. PIR 10 [API],
+Butkevicius,ZAL,F,5.3,0,5.4,4.0,5.4,16,1.0,0,propustio poslednje 2 ut. [API],0.25
+Ulanovas,ZAL,F,5.8,0,6.1,7.4,6.1,18,1.0,0,prosla ut. PIR 8 [API],
+Sirvydis,ZAL,G,4.0,0,3.6,3.5,3.6,5,1.0,0,prosla ut. PIR 6 [API],
+Lee,ZAL,G,6.7,0,7.1,11.0,7.1,14,1.0,0,prosla ut. PIR 1 [API],
+Akobundu-Ehiogu,ZAL,C,4.0,0,2.0,0.0,2.0,4,1.0,0,propustio poslednje 4 ut. [API],0
+Evans,ZAL,G,6.7,0,7.1,8.0,7.1,11,1.0,0,prosla ut. PIR 10 [API],
+Allman,PAR,G,7.8,0,8.5,13.8,8.5,14,1.0,0,prosla ut. PIR 12 [API],
+JonesPAR,PAR,G,15.9,0,18.6,23.6,18.6,18,1.0,0,prosla ut. PIR 19 [API],
+Vildoza,PAR,G,6.2,0,6.5,-1.0,6.5,13,1.0,0,propustio poslednje 3 ut. [API],0
+ThompsonPAR,PAR,F,6.7,0,7.1,7.5,7.1,15,1.0,0,prosla ut. PIR 8 [API],
+Nakic,PAR,F,4.0,0,0.2,-3.0,0.2,4,1.0,0,propustio poslednje 4 ut. [API],0
+Tanaskovic,PAR,C,6.9,0,7.4,4.5,7.4,17,1.0,0,propustio poslednje 1 ut. [API],0.5
+Stevens,PAR,F,9.3,0,10.4,6.0,10.4,11,1.0,0,prosla ut. PIR 9 [API],
+HayesPAR,PAR,C,10.8,0,12.2,13.4,12.2,15,1.0,0,prosla ut. PIR 15 [API],
+Lakic,PAR,F,4.0,0,1.5,3.0,1.5,16,1.0,0,prosla ut. PIR -1 [API],
+Jekiri,PAR,C,9.6,0,10.7,3.4,10.7,14,1.0,0,prosla ut. PIR 1 [API],
+Willis,PAR,C,5.0,0,5.0,5.0,5.0,3,1.0,0,prosla ut. PIR 4 [API],
+Pajola,PAR,G,6.7,0,7.2,6.2,7.2,18,1.0,0,prosla ut. PIR 0 [API],
+Sy,PAR,F,4.0,0,1.6,1.6,1.6,5,1.0,0,propustio poslednje 12 ut. [API],0
+Lauvergne,PAR,C,4.0,0,0.4,0.4,0.4,8,1.0,0,propustio poslednje 8 ut. [API],0
+Franks,PAR,F,7.2,0,7.8,5.5,7.8,10,1.0,0,prosla ut. PIR 9 [API],
+Reeves,PAR,G,4.0,0,2.0,-1.0,2.0,7,1.0,0,propustio poslednje 4 ut. [API],0
+Marinkovic,PAR,F,5.0,0,5.0,4.5,5.0,8,1.0,0,prosla ut. PIR 3 [API],
+Silva,PAR,C,4.0,0,2.5,3.0,2.5,6,1.0,0,prosla ut. PIR -1 [API],
+Bello,VIR,G,4.9,0,4.9,4.2,4.9,18,1.0,0,prosla ut. PIR 14 [API],
+Frazier,VIR,G,7.3,0,7.9,8.6,7.9,18,1.0,0,prosla ut. PIR 3 [API],
+Carr,VIR,G,9.9,0,11.1,13.5,11.1,17,1.0,0,prosla ut. PIR 28 [API],
+Moore,VIR,G,10.2,0,11.6,14.8,11.6,18,1.0,0,prosla ut. PIR 7 [API],
+EdwardsVIR,VIR,F,7.4,0,7.9,11.2,7.9,18,1.0,0,prosla ut. PIR 12 [API],
+Baldasso,VIR,G,4.0,0,2.5,1.2,2.5,11,1.0,0,prosla ut. PIR 6 [API],
+AlstonJr.,VIR,F,7.8,0,8.4,9.2,8.4,18,1.0,0,prosla ut. PIR 2 [API],
+Hackett,VIR,G,4.6,0,4.5,6.0,4.5,15,1.0,0,propustio poslednje 1 ut. [API],0.5
+Ferrari,VIR,F,4.0,0,0.1,0.1,0.1,8,1.0,0,propustio poslednje 6 ut. [API],0
+Diarra,VIR,C,17.0,0,20.0,23.6,20.0,18,1.0,0,prosla ut. PIR 20 [API],
+Klintman,VIR,F,6.5,0,6.9,5.3,6.9,15,1.0,0,prosla ut. PIR 12 [API],
+Diouf,VIR,C,7.7,0,8.3,11.4,8.3,18,1.0,0,prosla ut. PIR 10 [API],
+Kokila,VIR,C,4.0,0,3.7,1.6,3.7,15,1.0,0,prosla ut. PIR 7 [API],
+Abass,VIR,F,7.2,0,7.8,7.8,7.8,5,1.0,0,prosla ut. PIR 5 [API],
+BaldwinIv,FBT,G,11.5,0,13.1,11.8,13.1,17,1.0,0,propustio poslednje 1 ut. [API],0.5
+Melli,FBT,F,6.8,0,7.3,7.3,7.3,10,1.0,0,propustio poslednje 8 ut. [API],0
+Sanli,FBT,C,4.0,0,1.9,3.4,1.9,16,1.0,0,prosla ut. PIR 5 [API],
+HortonTucker,FBT,G,12.0,0,13.8,12.8,13.8,18,1.0,0,prosla ut. PIR 27 [API],
+Juzang,FBT,F,6.1,0,6.3,3.8,6.3,12,1.0,0,prosla ut. PIR 2 [API],
+Forrest,FBT,G,7.9,1,5.4,5.0,5.4,16,1.0,1,prosla ut. PIR -2 [API],
+Key,FBT,F,7.3,0,7.9,7.9,7.9,11,1.0,0,propustio poslednje 7 ut. [API],0
+Clyburn,FBT,F,10.3,0,11.6,17.0,11.6,18,1.0,0,prosla ut. PIR 14 [API],
+Shields,FBT,F,12.5,0,14.4,20.2,14.4,18,1.0,0,prosla ut. PIR 25 [API],
+Sargiunas,FBT,G,4.0,0,3.8,4.0,3.8,13,1.0,0,prosla ut. PIR 9 [API],
+Bingham,FBT,C,5.9,0,6.1,2.2,6.1,17,1.0,0,prosla ut. PIR 9 [API],
+Larkin,FBT,G,8.7,0,9.6,11.6,9.6,14,1.0,0,prosla ut. PIR 8 [API],
+Powell,FBT,C,7.0,0,7.6,6.8,7.6,9,1.0,0,prosla ut. PIR 16 [API],
+Kalaitzakis,PAO,G,4.0,0,1.7,1.7,1.7,9,1.0,0,propustio poslednje 6 ut. [API],0
+Francisco,PAO,G,12.1,0,13.9,17.6,13.9,18,1.0,0,prosla ut. PIR 22 [API],
+Badio,PAO,G,4.0,0,3.4,1.8,3.4,17,1.0,0,prosla ut. PIR 0 [API],
+Rogkavopoulos,PAO,F,6.3,0,6.7,6.0,6.7,9,1.0,0,prosla ut. PIR 6 [API],
+Grant,PAO,G,5.8,0,6.0,6.0,6.0,16,1.0,0,prosla ut. PIR 13 [API],
+Lessort,PAO,C,14.3,0,16.6,13.0,16.6,18,1.0,0,prosla ut. PIR 12 [API],
+Yabusele,PAO,F,8.5,0,9.3,8.0,9.3,18,1.0,0,prosla ut. PIR 6 [API],
+Bonga,PAO,F,6.9,0,7.4,11.6,7.4,16,1.0,0,prosla ut. PIR 13 [API],
+Hernangomez,PAO,F,6.3,0,6.7,5.8,6.7,15,1.0,0,prosla ut. PIR 8 [API],
+Mitoglou,PAO,F,6.7,0,7.1,7.1,7.1,12,1.0,0,propustio poslednje 5 ut. [API],0
+Mantzoukas,PAO,F,6.2,0,6.5,6.5,6.5,6,1.0,0,propustio poslednje 12 ut. [API],0
+Hayes-Davis,PAO,F,10.0,0,11.3,9.2,11.3,15,1.0,0,propustio poslednje 1 ut. [API],0.5
+Fall,PAO,C,4.0,0,3.3,2.4,3.3,12,1.0,0,prosla ut. PIR 3 [API],
+Nunn,PAO,G,12.7,0,14.6,8.4,14.6,12,1.0,0,prosla ut. PIR 10 [API],
+Sloukas,PAO,G,5.3,0,5.3,3.8,5.3,9,1.0,0,prosla ut. PIR 4 [API],
+Warren,PBB,F,8.1,0,8.8,5.0,8.8,12,1.0,0,propustio poslednje 1 ut. [API],0.5
+Hifi,PBB,G,16.2,0,19.0,17.0,19.0,15,1.0,0,prosla ut. PIR 13 [API],
+Tarpey,PBB,G,5.3,0,5.4,6.0,5.4,14,1.0,0,prosla ut. PIR 1 [API],
+Cavaliere,PBB,F,4.2,0,4.1,3.6,4.1,17,1.0,0,prosla ut. PIR 9 [API],
+Herrera,PBB,G,6.4,0,6.7,4.0,6.7,18,1.0,0,prosla ut. PIR 5 [API],
+Rhoden,PBB,G,9.2,0,10.3,10.3,10.3,14,1.0,0,propustio poslednje 2 ut. [API],0.25
+Etienne,PBB,G,6.7,0,7.1,7.1,7.1,12,1.0,0,propustio poslednje 5 ut. [API],0
+Dokossi,PBB,C,10.2,0,11.6,14.0,11.6,18,1.0,0,prosla ut. PIR 20 [API],
+Faye,PBB,C,9.3,0,10.4,11.0,10.4,18,1.0,0,prosla ut. PIR 4 [API],
+Morgan,PBB,F,4.0,0,1.5,0.0,1.5,18,1.0,0,prosla ut. PIR 4 [API],
+Johnson,PBB,F,6.5,0,6.8,7.6,6.8,16,1.0,0,prosla ut. PIR 0 [API],
+Hommes,PBB,F,4.0,0,3.4,3.5,3.4,10,1.0,0,prosla ut. PIR 6 [API],
+Ntilikina,PBB,G,5.5,0,5.6,6.2,5.6,10,1.0,0,prosla ut. PIR 15 [API],
+Ayayi,PBB,G,4.0,0,3.2,0.6,3.2,14,1.0,0,prosla ut. PIR -2 [API],
+Pereira,PBB,F,6.3,0,6.7,9.0,6.7,6,1.0,0,propustio poslednje 4 ut. [API],0
+Shorts,VBC,G,16.3,0,19.2,16.8,19.2,18,1.0,0,prosla ut. PIR 15 [API],
+Taylor,VBC,F,10.7,0,12.2,12.4,12.2,18,1.0,0,prosla ut. PIR 12 [API],
+Puerto,VBC,G,4.6,0,4.6,3.0,4.6,18,1.0,0,prosla ut. PIR 1 [API],
+Reuvers,VBC,F,7.5,0,8.1,8.1,8.1,7,1.0,0,propustio poslednje 11 ut. [API],0
+Saint-Supery,VBC,G,4.0,0,3.2,5.2,3.2,15,1.0,0,prosla ut. PIR 2 [API],
+Cardenas,VBC,G,4.6,0,4.5,5.0,4.5,16,1.0,0,prosla ut. PIR -2 [API],
+Osetkowski,VBC,F,4.3,0,4.2,3.0,4.2,18,1.0,0,prosla ut. PIR 0 [API],
+MooreVBC,VBC,G,4.0,0,3.5,4.0,3.5,13,1.0,0,propustio poslednje 2 ut. [API],0.25
+Brooks,VBC,G,10.9,0,12.3,11.6,12.3,18,1.0,0,prosla ut. PIR 36 [API],
+Sako,VBC,C,10.1,0,11.4,10.8,11.4,18,1.0,0,prosla ut. PIR 7 [API],
+Mirotic,VBC,F,11.1,0,12.6,9.8,12.6,14,1.0,0,prosla ut. PIR 13 [API],
+Rivero,VBC,F,7.4,0,8.0,8.5,8.0,17,1.0,0,prosla ut. PIR 9 [API],
+Corbalan,VBC,F,5.1,0,5.1,7.2,5.1,15,1.0,0,prosla ut. PIR 10 [API],
+Gueye,VBC,F,4.0,0,1.3,1.5,1.3,7,1.0,0,propustio poslednje 3 ut. [API],0
+Dotson,BJK,G,7.3,0,7.9,1.0,7.9,15,1.0,0,propustio poslednje 1 ut. [API],0.5
+Jeffries,BJK,F,5.9,0,6.1,4.8,6.1,9,1.0,0,prosla ut. PIR 2 [API],
+Dejulius,BJK,G,7.1,0,7.6,11.4,7.6,15,1.0,0,prosla ut. PIR 18 [API],
+Ugurlu,BJK,G,4.0,0,1.8,1.8,1.8,8,1.0,0,propustio poslednje 9 ut. [API],0
+MorganBJK,BJK,C,6.9,0,7.3,6.0,7.3,18,1.0,0,prosla ut. PIR 5 [API],
+Birsen,BJK,C,4.0,0,3.2,3.5,3.2,12,1.0,0,propustio poslednje 3 ut. [API],0
+Wilbekin,BJK,G,11.1,0,12.7,13.6,12.7,18,1.0,0,prosla ut. PIR 13 [API],
+Omoruyi,BJK,C,7.4,0,8.0,3.0,8.0,17,1.0,0,prosla ut. PIR -2 [API],
+BrownBJK,BJK,F,6.6,0,6.9,6.0,6.9,17,1.0,0,prosla ut. PIR 13 [API],
+Nowell,BJK,G,6.6,0,7.0,5.0,7.0,14,1.0,0,prosla ut. PIR 7 [API],
+Gabriel,BJK,C,6.8,0,7.3,7.3,7.3,13,1.0,0,propustio poslednje 5 ut. [API],0
+Zizic,BJK,C,9.2,0,10.2,14.7,10.2,15,1.0,0,propustio poslednje 2 ut. [API],0.25
+Korkmaz,BJK,F,4.6,0,4.5,5.8,4.5,11,1.0,0,prosla ut. PIR 11 [API],
+WalkerIv,BJK,G,11.3,0,12.9,10.7,12.9,9,1.0,0,propustio poslednje 2 ut. [API],0.25
+Sissoko,BJK,C,4.0,0,3.8,3.8,3.8,4,1.0,0,prosla ut. PIR 0 [API],
