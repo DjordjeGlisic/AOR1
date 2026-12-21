@@ -3,7 +3,7 @@ import sys, io, contextlib
 from collections import defaultdict
 S="/tmp/claude-0/s/108866585260/scratchpad"
 NT=int(sys.argv[1]) if len(sys.argv)>1 else 4
-sys.argv=["x","--config","round19.json","--players",f"{S}/r19nomon.csv","--sims","10","--screen-sims","10","--beam","5"]
+sys.argv=["x","--config","round19.json","--players",f"{S}/r19b.csv","--sims","10","--screen-sims","10","--beam","5"]
 with contextlib.redirect_stdout(io.StringIO()):
     exec(open("round_optimizer.py").read())
 budget=104.1-7.1
